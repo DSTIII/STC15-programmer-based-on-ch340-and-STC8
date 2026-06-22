@@ -1,0 +1,19 @@
+# Keil C51 build outputs
+Objects/
+Listings/
+*.obj
+*.hex
+*.lnp
+*.m51
+*.lst
+*.build_log.htm
+
+# Keil user-specific GUI state
+*.uvgui.*
+
+# ISP programmer logs
+stcisp_log/
+
+# OS files
+Thumbs.db
+Desktop.ini
